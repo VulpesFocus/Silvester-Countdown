@@ -33,9 +33,24 @@ function Firework()
         colors: ['#FF0000', '#00FF00', '#0000FF', "#eeff00", "#ffffff", "#ff00ff"],
         particleCount: Partikel,
         interval: intervall, 
-    }); 
+    });    
 
-    fireworks.startAnimation();     
+    fireworks.startAnimation(); 
+
+    document.addEventListener("visibilitychange", () => 
+    {
+        if (!fireworks) return;
+        
+        if (document.visibilityState === "visible") 
+        {
+            fireworks.startAnimation(); 
+        }
+        else 
+        {
+            fireworks.stopAnimation(); 
+        }
+    });
+
 }
 
 var jahr = new Date().getFullYear();
