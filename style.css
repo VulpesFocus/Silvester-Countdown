@@ -1,0 +1,138 @@
+body 
+{
+    /*
+    background: url(firework.jpg);
+    background-size: cover;
+    */ 
+
+    background-color: rgb(4, 2, 14);
+    margin: 0px;
+    height: 100dvh;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.container 
+{
+    border: rgba(48, 44, 100, 0.3) 2px solid; 
+    background-color: rgba(48, 44, 100, 0.4);
+    border-radius: 20px;
+    width: 55%;
+    height: 50%;
+}
+
+
+.YearContainer
+{
+    margin-top: 8%; 
+}
+
+#year 
+{
+    color: white; 
+    font-size: 55px;
+    text-align: center;
+}
+
+.CountdownContainer
+{
+    height: 60%;
+    display: flex;
+    justify-content: space-evenly;
+}
+
+#Tage
+{
+    background-color: rgba(237, 212, 27, 0.8);
+    border: rgba(237, 212, 27, 0.8) 2px solid;
+}
+
+#Stunden
+{
+    background-color: rgba(77, 236, 162, 0.6);
+    border: rgba(77, 236, 162, 0.5) 2px solid;
+}
+
+#Minuten
+{
+    background-color: rgba(178, 117, 247, 0.6);
+    border: rgba(178, 117, 247, 0.6) 2px solid;
+}
+
+#Sekunden
+{
+    background-color: rgba(255, 73, 222, 0.6);
+    border: rgba(255, 73, 222, 0.6) 2px solid;
+}
+
+#newyear
+{
+    color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 60px;
+}
+
+h2 
+{
+    border-radius: 40px; 
+    width: 15%;
+    display: flex; 
+    justify-content: center;
+    align-items: center;
+    font-size: 80px;
+    color: rgb(230, 230, 230);
+}
+
+@media (max-width: 1200px) {
+    .container {
+        width: 90%;
+        height: auto;
+        padding: 20px 0;
+    }
+    
+    #year {
+        font-size: 60px;
+    }
+    
+    h2 {
+        font-size: 50px;
+        width: 15%;
+        height: 10dvh;
+    }
+    
+    .CountdownContainer {
+        height: auto;
+        gap: 10px;
+    }
+}
+
+@media (max-width: 600px) {
+    .container {
+        width: 90%;
+        height: auto;
+        padding: 20px 0;
+    }
+    
+    #year {
+        font-size: 25px;
+    }
+    
+    h2 {
+        font-size: 26px;
+        width: 18%;
+    }
+    
+    .CountdownContainer {
+        height: auto;
+        gap: 10px;
+    }
+
+    #newyear
+    {
+        font-size: 20px;
+    }
+}
